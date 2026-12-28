@@ -318,7 +318,8 @@ input[type="checkbox"] {
   gap: 8px;
   margin: 0 -8px;
 }
-.sidebar nav button {
+.sidebar nav button,
+.sidebar nav a {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -329,7 +330,8 @@ input[type="checkbox"] {
   border-radius: 9px;
   min-height: 48px;
 }
-.sidebar nav button:hover {
+.sidebar nav button:hover,
+.sidebar nav a:hover {
   background: #ffffff0b;
   color: white;
 }
@@ -1295,6 +1297,24 @@ input[type="checkbox"] {
 }
 .login-panel .button {
   margin-top: 12px;
+}
+.intro-inline-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: #eef5ec;
+  border: 1px solid #d4e6d2;
+  color: #163e35;
+  font-size: 13px;
+  font-weight: 700;
+}
+.intro-inline-link:hover {
+  background: #dcebdc;
 }
 .login-foot {
   display: flex;

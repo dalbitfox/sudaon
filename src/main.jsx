@@ -1681,6 +1681,10 @@ function Dashboard({ health, owner, setOwner }) {
               {label}
             </button>
           ))}
+          <a href="/intro.html" target="_blank" rel="noopener">
+            <Sparkles size={18} />
+            소개 영상
+          </a>
         </nav>
       )}
       <aside className="sidebar">
@@ -1702,6 +1706,10 @@ function Dashboard({ health, owner, setOwner }) {
               {key === "dashboard" && <span className="nav-indicator" />}
             </button>
           ))}
+          <a href="/intro.html" target="_blank" rel="noopener">
+            <Sparkles size={19} />
+            소개 모션그래픽
+          </a>
         </nav>
         <div className="sidebar-note">
           <span className="sidebar-note-icon">
@@ -1847,6 +1855,16 @@ function Dashboard({ health, owner, setOwner }) {
                     </Button>
                   </>
                 )}
+                <a
+                  className="intro-inline-link"
+                  href="/intro.html"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <Sparkles size={15} />
+                  수다온이 처음이신가요? 45초 모션그래픽 소개 보기
+                  <ArrowUpRight size={15} />
+                </a>
                 <div className="login-foot">
                   <ShieldCheck size={14} /> 개인·비상업적 발표를 위한 공간
                 </div>
